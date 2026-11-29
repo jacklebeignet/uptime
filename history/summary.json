@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/beignet-api.wisp.uno.ico",
     "slug": "beignet-api",
     "status": "down",
-    "uptime": "98.96%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "98.96%",
+    "uptime": "98.69%",
+    "uptimeDay": "65.68%",
+    "uptimeWeek": "95.10%",
+    "uptimeMonth": "98.87%",
+    "uptimeYear": "98.69%",
     "time": 2587,
-    "timeDay": 835,
-    "timeWeek": 879,
-    "timeMonth": 2465,
+    "timeDay": 0,
+    "timeWeek": 866,
+    "timeMonth": 2518,
     "timeYear": 2587,
     "dailyMinutesDown": {
       "2026-07-24": 103,
@@ -35,7 +35,8 @@
       "2026-09-27": 52,
       "2026-09-26": 73,
       "2026-10-03": 45,
-      "2026-11-28": 5
+      "2026-11-29": 344,
+      "2026-11-28": 151
     }
   },
   {
@@ -44,15 +45,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/beignet.deez.nz.ico",
     "slug": "beignet-api-backup",
     "status": "down",
-    "uptime": "96.14%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.56%",
-    "uptimeYear": "96.14%",
+    "uptime": "95.88%",
+    "uptimeDay": "66.02%",
+    "uptimeWeek": "95.15%",
+    "uptimeMonth": "92.44%",
+    "uptimeYear": "95.88%",
     "time": 723,
-    "timeDay": 758,
-    "timeWeek": 752,
-    "timeMonth": 792,
+    "timeDay": 0,
+    "timeWeek": 732,
+    "timeMonth": 799,
     "timeYear": 723,
     "dailyMinutesDown": {
       "2026-08-03": 141,
@@ -65,7 +66,9 @@
       "2026-10-03": 40,
       "2026-10-30": 77,
       "2026-11-18": 1361,
-      "2026-11-17": 1386
+      "2026-11-17": 1386,
+      "2026-11-29": 344,
+      "2026-11-28": 146
     }
   },
   {
@@ -80,9 +83,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 143,
-    "timeDay": 132,
-    "timeWeek": 125,
-    "timeMonth": 140,
+    "timeDay": 172,
+    "timeWeek": 124,
+    "timeMonth": 136,
     "timeYear": 143,
     "dailyMinutesDown": {}
   }
