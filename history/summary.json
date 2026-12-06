@@ -7,7 +7,7 @@
     "status": "up",
     "uptime": "98.47%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "94.54%",
+    "uptimeWeek": "95.31%",
     "uptimeMonth": "97.59%",
     "uptimeYear": "98.47%",
     "time": 2513,
@@ -44,12 +44,12 @@
     "url": "http://beignet.deez.nz:15037/",
     "icon": "https://icons.duckduckgo.com/ip3/beignet.deez.nz.ico",
     "slug": "beignet-api-backup",
-    "status": "up",
-    "uptime": "95.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.54%",
+    "status": "down",
+    "uptime": "95.81%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "95.31%",
     "uptimeMonth": "91.33%",
-    "uptimeYear": "95.80%",
+    "uptimeYear": "95.81%",
     "time": 723,
     "timeDay": 711,
     "timeWeek": 718,
@@ -68,7 +68,8 @@
       "2026-11-18": 1361,
       "2026-11-17": 1386,
       "2026-11-29": 905,
-      "2026-11-28": 146
+      "2026-11-28": 146,
+      "2026-12-06": 0
     }
   },
   {
