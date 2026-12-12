@@ -4,17 +4,17 @@
     "url": "https://beignet-api.wisp.uno/",
     "icon": "https://icons.duckduckgo.com/ip3/beignet-api.wisp.uno.ico",
     "slug": "beignet-api",
-    "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "99.03%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "97.55%",
-    "uptimeYear": "98.54%",
-    "time": 2396,
-    "timeDay": 555,
-    "timeWeek": 726,
-    "timeMonth": 797,
-    "timeYear": 2396,
+    "status": "up",
+    "uptime": "98.53%",
+    "uptimeDay": "98.71%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "97.54%",
+    "uptimeYear": "98.53%",
+    "time": 2388,
+    "timeDay": 591,
+    "timeWeek": 732,
+    "timeMonth": 798,
+    "timeYear": 2388,
     "dailyMinutesDown": {
       "2026-07-24": 103,
       "2026-07-25": 61,
@@ -38,7 +38,7 @@
       "2026-11-29": 905,
       "2026-11-28": 151,
       "2026-12-06": 3,
-      "2026-12-12": 14
+      "2026-12-12": 19
     }
   },
   {
